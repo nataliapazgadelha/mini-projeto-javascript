@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tarefas</title>
+  <link rel="stylesheet" href="index.css">
+  <script src="https://unpkg.com/boxicons@2.1.4/dist/boxicons.js"></script>
+</head>
+<body>
+  <header>
+    <input type="text" id="busca" placeholder="pesquisar por título">
+  </header>
+
+  <main>
+    <section id="tarefas">
+      <h2>
+        Tarefas
+        <button id="btn-nova" type="button">Nova tarefa</button>
+      </h2>
+
+      <h6 id="vazio">Nenhuma tarefa registrada</h6>
+
+      <ul id="lista"></ul>
+    </section>
+  </main>
+
+  <div id="overlay" hidden>
+    <div class="modal">
+      <form id="form">
+        <h3>
+          Criar tarefa
+          <box-icon name="x" id="btn-fechar"></box-icon>
+        </h3>
+
+        <label for="titulo">Título</label>
+        <input type="text" id="titulo">
+
+        <label for="descricao">Descrição</label>
+        <textarea id="descricao"></textarea>
+
+        <button type="submit">Criar</button>
+      </form>
+    </div>
+  </div>
+
+  <script src="index.js"></script>
+</body>
+</html>
